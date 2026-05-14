@@ -1,0 +1,40 @@
+{
+  "name": "openclaw-one-click-deployment-lite",
+  "version": "1.0.0",
+  "description": "One-click deployment of OpenClaw on Huawei Cloud Flexus L Instance (Lite Version - WebUI via Console)",
+  "author": "OpenClaw",
+  "keywords": [
+    "OpenClaw",
+    "deployment",
+    "Flexus L Instance",
+    "Huawei Cloud",
+    "one-click",
+    "lite"
+  ],
+  "capabilities": [
+    "instance_creation",
+    "openclaw_deployment",
+    "model_management",
+    "channel_management",
+    "webui_access",
+    "automation"
+  ],
+  "supported_formats": [
+    "json"
+  ],
+  "environment": {
+    "required": [
+      "HUAWEICLOUD_SDK_AK",
+      "HUAWEICLOUD_SDK_SK"
+    ],
+    "optional": [
+      "HUAWEICLOUD_REGION"
+    ]
+  },
+  "dependencies": {
+    "python": ">=3.8",
+    "packages": [
+      "requests>=2.31.0"
+    ]
+  }
+}
